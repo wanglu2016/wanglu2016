@@ -12,28 +12,63 @@ Writer and independent scholar working on Chinese intellectual history and Abhid
 
 **[人类知识疆域图](https://wanglu2016.github.io/zhishi-jiangyu/)** · [从图上看出的十件事](https://wanglu2016.github.io/zhishi-jiangyu/faxian.html) · [源码](https://github.com/wanglu2016/zhishi-jiangyu)
 
-把年份从 1980 年拖到今天。先按论文和书的数量看，再换成引用次数，哪些学科的版图变大了？
+从 1980 年看到今天，先按论文和书的数量画地图，再换成引用次数。哪些学科的版图一下子变大了？
 
-下面 16 张图，从日常最常碰到的疑问排起。点学科名就能打开地图。
+**[文科去来](https://wanglu2016.github.io/wenke-qulai/)** · [学科分流](https://wanglu2016.github.io/wenke-qulai/fenliu.html) · [源码](https://github.com/wanglu2016/wenke-qulai)
 
-| 学科 | 进去可以追问什么 | 源码 |
+文科的地盘变小了吗？按藏书、论文和学生人数各量一遍，答案一样吗？再看看今天独立成科的学问，有多少曾经算作文科。
+
+下面 28 张图，从日常生活里最常碰到的问题排起。**点学科名看全图，点问题直接试一试。**
+
+[健康、学习与日常决策](#健康学习与日常决策) · [技术与社会变迁](#技术与社会变迁) · [语言、艺术与信仰](#语言艺术与信仰) · [自然科学与数学](#自然科学与数学)
+
+### 健康、学习与日常决策
+
+| 学科 | 从一个问题开始 | 源码 |
 |---|---|---|
-| 01 [医学](https://wanglu2016.github.io/yixue-jiangyu/) | 切换年龄段，从青年到老年，哪些病造成的健康损失最大？ | [查看](https://github.com/wanglu2016/yixue-jiangyu) |
-| 02 [心理学](https://wanglu2016.github.io/xinlixue-jiangyu/) | 把重复实验的结果算进去，哪些心理学发现还站得住？ | [查看](https://github.com/wanglu2016/xinlixue-jiangyu) |
-| 03 [经济学](https://wanglu2016.github.io/jingjixue-jiangyu/) | 选一场论战，看看双方在反驳什么，后来还有多少人在接着研究？ | [查看](https://github.com/wanglu2016/jingjixue-jiangyu) |
-| 04 [法学](https://wanglu2016.github.io/faxue-jiangyu/) | 从人与人的纠纷到国家与个人的关系，法律怎样划分权利的边界？ | [查看](https://github.com/wanglu2016/faxue-jiangyu) |
-| 05 [社会学](https://wanglu2016.github.io/shehuixue-jiangyu/) | 从家庭走到社会分层，哪些研究把个人经历和社会结构连了起来？ | [查看](https://github.com/wanglu2016/shehuixue-jiangyu) |
-| 06 [历史学](https://wanglu2016.github.io/lishixue-jiangyu/) | 同一段过去，哪些地方很早就有人写，哪些地方很晚才进入史书？ | [查看](https://github.com/wanglu2016/lishixue-jiangyu) |
-| 07 [哲学](https://wanglu2016.github.io/zhexue-jiangyu/) | 选一个困扰自己的问题，两千多年来，人们给过多少种不同的回答？ | [查看](https://github.com/wanglu2016/zhexue-jiangyu) |
-| 08 [神经科学](https://wanglu2016.github.io/shenjingkexue-jiangyu/) | 从一次神经放电到长久的记忆，研究者在多大的空间和多长的时间里观察它们？ | [查看](https://github.com/wanglu2016/shenjingkexue-jiangyu) |
-| 09 [人类学](https://wanglu2016.github.io/renleixue-jiangyu/) | 把田野调查的地点和作者的书桌连起来，谁在写谁的生活？ | [查看](https://github.com/wanglu2016/renleixue-jiangyu) |
-| 10 [政治学](https://wanglu2016.github.io/zhengzhixue-jiangyu/) | 让不同时代的政治思想同席表决，换一道议题，谁会换到另一边？ | [查看](https://github.com/wanglu2016/zhengzhixue-jiangyu) |
-| 11 [生物学](https://wanglu2016.github.io/shengwuxue-jiangyu/) | 从化石记录到人类基因，换一种观察尺度，生命世界呈现出什么图案？ | [查看](https://github.com/wanglu2016/shengwuxue-jiangyu) |
-| 12 [文学](https://wanglu2016.github.io/wenxue-jiangyu/) | 切换年代，看看今天仍被人记住的作家，曾经用哪些语言写作？ | [查看](https://github.com/wanglu2016/wenxue-jiangyu) |
-| 13 [数学](https://wanglu2016.github.io/shuxue-jiangyu/) | 沿着定理之间的联系走，原先互不相干的数学分支是怎样连起来的？ | [查看](https://github.com/wanglu2016/shuxue-jiangyu) |
-| 14 [材料学](https://wanglu2016.github.io/cailiaoxue-jiangyu/) | 从石器一路看到今天，哪些新材料开辟了新的研究领域？ | [查看](https://github.com/wanglu2016/cailiaoxue-jiangyu) |
-| 15 [宗教学](https://wanglu2016.github.io/zongjiaoxue-jiangyu/) | 研究同一种宗教，换了研究者的立场和方法，提出的问题有什么不同？ | [查看](https://github.com/wanglu2016/zongjiaoxue-jiangyu) |
-| 16 [佛教](https://wanglu2016.github.io/fojiao-jiangyu/) | 把地图拨回玄奘西行的年代，他记下的各国，哪里僧人最多？ | [查看](https://github.com/wanglu2016/fojiao-jiangyu) |
+| 01 [医学](https://wanglu2016.github.io/yixue-jiangyu/) | [在你这个年龄段，哪些病造成的健康损失最大？](https://wanglu2016.github.io/yixue-jiangyu/) | [查看](https://github.com/wanglu2016/yixue-jiangyu) |
+| 02 [教育学与学习科学](https://wanglu2016.github.io/jiaoyuxue-jiangyu/) | [学十二个生字，多看两遍和考自己两遍，隔天哪种记得牢？](https://wanglu2016.github.io/jiaoyuxue-jiangyu/renzi.html) | [查看](https://github.com/wanglu2016/jiaoyuxue-jiangyu) |
+| 03 [统计学](https://wanglu2016.github.io/tongjixue-jiangyu/) | [你给出的十个「有九成把握」的范围，有几个真能框住答案？](https://wanglu2016.github.io/tongjixue-jiangyu/bawo.html) | [查看](https://github.com/wanglu2016/tongjixue-jiangyu) |
+| 04 [心理学](https://wanglu2016.github.io/xinlixue-jiangyu/) | [那些出名的心理学实验，换一批人来重做，效果还剩多少？](https://wanglu2016.github.io/xinlixue-jiangyu/chongzuo.html) | [查看](https://github.com/wanglu2016/xinlixue-jiangyu) |
+| 05 [药理学](https://wanglu2016.github.io/yaolixue-jiangyu/) | [同一种药，吃一次和连续吃几次，血药浓度曲线差在哪儿？](https://wanglu2016.github.io/yaolixue-jiangyu/quliu.html) | [查看](https://github.com/wanglu2016/yaolixue-jiangyu) |
+| 06 [法学](https://wanglu2016.github.io/faxue-jiangyu/) | [公园门口写着「车辆禁止入内」，你会放轮椅进去吗？自行车呢？](https://wanglu2016.github.io/faxue-jiangyu/huajie.html) | [查看](https://github.com/wanglu2016/faxue-jiangyu) |
+| 07 [经济学](https://wanglu2016.github.io/jingjixue-jiangyu/) | [先答十道题。你和经济学家在哪些问题上分歧最大？](https://wanglu2016.github.io/jingjixue-jiangyu/gongshi.html) | [查看](https://github.com/wanglu2016/jingjixue-jiangyu) |
+| 08 [会计学](https://wanglu2016.github.io/kuaijixue-jiangyu/) | [同一家锅厂，生意照旧，只换记账方法，六年的利润能差多少？](https://wanglu2016.github.io/kuaijixue-jiangyu/lirun.html) | [查看](https://github.com/wanglu2016/kuaijixue-jiangyu) |
+
+### 技术与社会变迁
+
+| 学科 | 从一个问题开始 | 源码 |
+|---|---|---|
+| 09 [计算机科学](https://wanglu2016.github.io/jisuanjikexue-jiangyu/) | [让一个小模型读十六万首唐宋诗，只练猜下一个字，它先学会什么？](https://wanglu2016.github.io/jisuanjikexue-jiangyu/xueshi.html) | [查看](https://github.com/wanglu2016/jisuanjikexue-jiangyu) |
+| 10 [人口学](https://wanglu2016.github.io/renkouxue-jiangyu/) | [调高生育率，三十年后，人口金字塔会变成什么样？](https://wanglu2016.github.io/renkouxue-jiangyu/tuiyan.html) | [查看](https://github.com/wanglu2016/renkouxue-jiangyu) |
+| 11 [社会学](https://wanglu2016.github.io/shehuixue-jiangyu/) | [社会风气变了，是同一批人改了主意，还是换了一代人？](https://wanglu2016.github.io/shehuixue-jiangyu/huandai.html) | [查看](https://github.com/wanglu2016/shehuixue-jiangyu) |
+| 12 [历史学](https://wanglu2016.github.io/lishixue-jiangyu/) | [把史官给每一年写的字数画成山，哪几年是高峰，哪几年几乎空白？](https://wanglu2016.github.io/lishixue-jiangyu/biannian.html) | [查看](https://github.com/wanglu2016/lishixue-jiangyu) |
+| 13 [哲学](https://wanglu2016.github.io/zhexue-jiangyu/) | [同一道哲学题，你怎么答？哲学家和 AI 又怎么答？](https://wanglu2016.github.io/zhexue-jiangyu/jinri.html) | [查看](https://github.com/wanglu2016/zhexue-jiangyu) |
+| 14 [政治学](https://wanglu2016.github.io/zhengzhixue-jiangyu/) | [选票一张没变，只重划选区，能让四成选票赢得过半席位吗？](https://wanglu2016.github.io/zhengzhixue-jiangyu/huajie.html) | [查看](https://github.com/wanglu2016/zhengzhixue-jiangyu) |
+| 15 [人类学](https://wanglu2016.github.io/renleixue-jiangyu/) | [世界上哪些地方的人，用同一个词称呼爸爸和伯父？](https://wanglu2016.github.io/renleixue-jiangyu/jiaoren.html) | [查看](https://github.com/wanglu2016/renleixue-jiangyu) |
+
+### 语言、艺术与信仰
+
+| 学科 | 从一个问题开始 | 源码 |
+|---|---|---|
+| 16 [语言学](https://wanglu2016.github.io/yuyanxue-jiangyu/) | [一首用普通话读着不押韵的唐诗，换成家乡话呢？](https://wanglu2016.github.io/yuyanxue-jiangyu/yayun.html) | [查看](https://github.com/wanglu2016/yuyanxue-jiangyu) |
+| 17 [文学](https://wanglu2016.github.io/wenxue-jiangyu/) | [搜一搜汤显祖，和他同年去世的外国作家有哪些？](https://wanglu2016.github.io/wenxue-jiangyu/) | [查看](https://github.com/wanglu2016/wenxue-jiangyu) |
+| 18 [艺术史](https://wanglu2016.github.io/yishushi-jiangyu/) | [同一间屋子，用宋代界画和文艺复兴时期的透视法来画，差别在哪儿？](https://wanglu2016.github.io/yishushi-jiangyu/kanfa.html) | [查看](https://github.com/wanglu2016/yishushi-jiangyu) |
+| 19 [仪式研究](https://wanglu2016.github.io/yishi-jiangyu/) | [仪式里有一步做错了，这场礼还算数吗？你和古人判得一样吗？](https://wanglu2016.github.io/yishi-jiangyu/bucheng.html) | [查看](https://github.com/wanglu2016/yishi-jiangyu) |
+| 20 [宗教学](https://wanglu2016.github.io/zongjiaoxue-jiangyu/) | [清明上坟、球迷助威，哪些算宗教？你用的标准是什么？](https://wanglu2016.github.io/zongjiaoxue-jiangyu/jieshuo.html) | [查看](https://github.com/wanglu2016/zongjiaoxue-jiangyu) |
+| 21 [佛教](https://wanglu2016.github.io/fojiao-jiangyu/) | [玄奘记下的九十八国，哪里僧人最多？他在原文里是怎么说的？](https://wanglu2016.github.io/fojiao-jiangyu/xiyu.html) | [查看](https://github.com/wanglu2016/fojiao-jiangyu) |
+
+### 自然科学与数学
+
+| 学科 | 从一个问题开始 | 源码 |
+|---|---|---|
+| 22 [生物学](https://wanglu2016.github.io/shengwuxue-jiangyu/) | [按重量、物种数、论文数各排一次，哪类生物占的地盘最大？](https://wanglu2016.github.io/shengwuxue-jiangyu/shengling.html) | [查看](https://github.com/wanglu2016/shengwuxue-jiangyu) |
+| 23 [神经科学](https://wanglu2016.github.io/shenjingkexue-jiangyu/) | [让果蝇脑里一类神经元安静下来，再给同样的刺激，反应有何不同？](https://wanglu2016.github.io/shenjingkexue-jiangyu/guoying.html) | [查看](https://github.com/wanglu2016/shenjingkexue-jiangyu) |
+| 24 [地球科学](https://wanglu2016.github.io/diqiukexue-jiangyu/) | [过去十亿年，你的家乡跟着板块走了多远？跨过几次赤道？](https://wanglu2016.github.io/diqiukexue-jiangyu/) | [查看](https://github.com/wanglu2016/diqiukexue-jiangyu) |
+| 25 [化学](https://wanglu2016.github.io/huaxue-jiangyu/) | [两个分子长得像，闻起来也像吗？](https://wanglu2016.github.io/huaxue-jiangyu/qiwei.html) | [查看](https://github.com/wanglu2016/huaxue-jiangyu) |
+| 26 [材料学](https://wanglu2016.github.io/cailiaoxue-jiangyu/) | [做自行车架，既要轻，又要结实，哪些材料合适？](https://wanglu2016.github.io/cailiaoxue-jiangyu/xingzhi.html) | [查看](https://github.com/wanglu2016/cailiaoxue-jiangyu) |
+| 27 [物理学](https://wanglu2016.github.io/wulixue-jiangyu/) | [光看太阳光里缺了哪些颜色，能认出太阳里有哪些元素吗？](https://wanglu2016.github.io/wulixue-jiangyu/guangpu.html) | [查看](https://github.com/wanglu2016/wulixue-jiangyu) |
+| 28 [数学](https://wanglu2016.github.io/shuxue-jiangyu/) | [点开微积分基本定理，有多少后来的数学成果用到了它？](https://wanglu2016.github.io/shuxue-jiangyu/) | [查看](https://github.com/wanglu2016/shuxue-jiangyu) |
 
 ## 二、六个专题
 
